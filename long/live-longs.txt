@@ -1,34 +1,34 @@
 LONG SQUEEZE — RELEVÉ CONTINU (positions longues, achat d’actions haussières)
-Actualisé : 2026-11-30T16:12:51+01:00 Europe/Paris
+Actualisé : 2026-11-30T16:13:51+01:00 Europe/Paris
 PAPER — LIVE verrouillé — consultation en lecture seule
 Signal d’entrée (les 3 ensemble) : long si les 3 ensemble sur bougies 1h : (1) CASSURE dernier prix > plus haut des 20 bougies précédentes ET dernier > EMA20 > EMA50 ; (2) VOLUME bougie en cours ou dernière clôturée >= 2x la moyenne des 20 précédentes ET liquidité >= seuils MIN_DOLLAR_VOL ; (3) MOMENTUM +0,3 % sur 6 bougies ET prix > EMA20 journalière
 Reconstruction automatique toutes les 60 secondes. Prix cryptos : nouvelle demande au moment de cet export. Prix actions/matières : dernier prix disponible auprès du moteur.
-18 longs ouverts | latent total +1.4630 $ | 10 gagnants / 8 perdants (latent non encaissé, avec frais de sortie estimés)
+18 longs ouverts | latent total +1.4747 $ | 10 gagnants / 8 perdants (latent non encaissé, avec frais de sortie estimés)
 Stack PAPER 979.0338 $ | tickets engagés 360.0000 $ | budget libre 619.0338 $ | ticket suivant 20.0000 $
 Clôturés (revendus par leur règle de sortie) : 1 W / 14 L | PnL réalisé -20.97 $
 82 places libres sur 100. Nouveaux signaux frais : 0.
 
 symbole | entrée | dernier prix | latent net | % du ticket | fraîcheur source
-SPY | 761.590605 | 730.6 | -0.86261 $ | -4.31 % | 33 s au moteur
-NKE | 37.3936875 | 36.12 | -0.73020 $ | -3.65 % | 4 s au moteur
-LLY | 1432.73601 | 1398.33 | -0.52955 $ | -2.65 % | 2 s au moteur
-PEP | 143.9969625 | 142.14 | -0.30752 $ | -1.54 % | 25 s au moteur
-MCD | 282.891375 | 279.5 | -0.28940 $ | -1.45 % | 32 s au moteur
-KO | 96.8534025 | 96.48 | -0.12698 $ | -0.63 % | 2 s au moteur
-PLTR | 171.367641 | 170.9 | -0.10449 $ | -0.52 % | 5 s au moteur
-TLT | 81.1855725 | 81.051 | -0.08309 $ | -0.42 % | 13 s au moteur
-AAPL | 355.207515 | 356.64 | +0.03055 $ | +0.15 % | 5 s au moteur
-V | 424.73226 | 427.325 | +0.07192 $ | +0.36 % | 3 s au moteur
-WMT | 128.6392875 | 129.503 | +0.08409 $ | +0.42 % | 16 s au moteur
-COST | 1076.848155 | 1088.899 | +0.17349 $ | +0.87 % | 3 s au moteur
-F | 12.056025 | 12.265 | +0.29616 $ | +1.48 % | 5 s au moteur
-PG | 169.674795 | 172.99 | +0.34020 $ | +1.70 % | 15 s au moteur
-TSLA | 398.369085 | 408.035 | +0.43456 $ | +2.17 % | 13 s au moteur
-T | 22.13106 | 22.995 | +0.72959 $ | +3.65 % | 53 s au moteur
-DIS | 120.3951675 | 126.865 | +1.02316 $ | +5.12 % | 16 s au moteur
-PANW | 367.24353 | 392.31 | +1.31308 $ | +6.57 % | 12 s au moteur
+SPY | 761.590605 | 730.7 | -0.85999 $ | -4.30 % | 30 s au moteur
+NKE | 37.3936875 | 36.232 | -0.67039 $ | -3.35 % | 3 s au moteur
+LLY | 1432.73601 | 1398.255 | -0.53060 $ | -2.65 % | 32 s au moteur
+PEP | 143.9969625 | 142.195 | -0.29989 $ | -1.50 % | 18 s au moteur
+MCD | 282.891375 | 279.485 | -0.29045 $ | -1.45 % | 9 s au moteur
+KO | 96.8534025 | 96.49 | -0.12492 $ | -0.62 % | 33 s au moteur
+TLT | 81.1855725 | 80.99 | -0.09810 $ | -0.49 % | 17 s au moteur
+PLTR | 171.367641 | 171.13 | -0.07768 $ | -0.39 % | 1 s au moteur
+AAPL | 355.207515 | 356.64 | +0.03055 $ | +0.15 % | 37 s au moteur
+V | 424.73226 | 426.77 | +0.04582 $ | +0.23 % | 3 s au moteur
+WMT | 128.6392875 | 129.55 | +0.09139 $ | +0.46 % | 11 s au moteur
+COST | 1076.848155 | 1088.265 | +0.16173 $ | +0.81 % | 45 s au moteur
+F | 12.056025 | 12.255 | +0.27960 $ | +1.40 % | 16 s au moteur
+PG | 169.674795 | 173 | +0.34137 $ | +1.71 % | 46 s au moteur
+TSLA | 398.369085 | 407.89 | +0.42729 $ | +2.14 % | 5 s au moteur
+T | 22.13106 | 23 | +0.73410 $ | +3.67 % | 24 s au moteur
+DIS | 120.3951675 | 126.795 | +1.01155 $ | +5.06 % | 14 s au moteur
+PANW | 367.24353 | 392.13 | +1.30329 $ | +6.52 % | 12 s au moteur
 
-Dernier export du moteur utilisé : 2026-11-30T16:12:32+0100
+Dernier export du moteur utilisé : 2026-11-30T16:13:32+0100
 Le nominal de ce TXT n’est pas celui des performances encaissées. Ne jamais confondre latent et clôtures réalisées.
 Interface Long Squeeze : cryptos rafraîchies chaque seconde dans le navigateur si Binance répond. Le site public et GitHub peuvent ajouter du délai.
 Aucune position, aucun réglage, aucune base de trading modifiés.
