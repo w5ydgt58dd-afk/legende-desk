@@ -1,64 +1,65 @@
 SHORT SQUEEZE — RELEVÉ CONTINU
-Actualisé : 2026-12-03T16:10:54+01:00 Europe/Paris
+Actualisé : 2026-12-03T16:11:58+01:00 Europe/Paris
 PAPER — LIVE verrouillé — consultation en lecture seule
 Reconstruction automatique toutes les 60 secondes. Prix cryptos : nouvelle demande au moment de cet export. Prix actions/matières : dernier prix disponible auprès du moteur.
-49 shorts ouverts | latent total -26.2378 $ | 10 gagnants / 39 perdants (latent non encaissé, avec frais de sortie estimés)
-Stack PAPER 1005.1610 $ | tickets engagés 943.8210 $ | budget libre 61.3400 $ | ticket suivant 9.2010 $
+50 shorts ouverts | latent total -26.4341 $ | 10 gagnants / 40 perdants (latent non encaissé, avec frais de sortie estimés)
+Stack PAPER 1005.1610 $ | tickets engagés 953.0220 $ | budget libre 52.1390 $ | ticket suivant 7.8208 $
 Clôturés (rachetés par leur règle de sortie) : 402 W / 122 L | PnL réalisé +5.16 $
-51 places libres sur 100. Nouveaux signaux frais : 0.
+50 places libres sur 100. Nouveaux signaux frais : 0.
 
 symbole | entrée | dernier prix | latent net | % du ticket | fraîcheur source
-SI=F | 42.508735 | 46.405 | -2.46399 $ | -9.43 % | 619 s au moteur
-SHOP | 132.363785 | 139.43 | -2.41546 $ | -5.60 % | 21 s au moteur
-GLD | 317.48118 | 344.83 | -2.11943 $ | -8.88 % | 10 s au moteur
-UNH | 349.715055 | 364.6 | -1.97221 $ | -4.51 % | 11 s au moteur
-IWM | 262.96845 | 274.8 | -1.69498 $ | -4.76 % | 13 s au moteur
-COST | 1071.673895 | 1102.685 | -1.61861 $ | -3.15 % | 15 s au moteur
-ETHUSDT | 1497.440905 | 1570.39 | -1.59039 $ | -5.13 % | prix Binance lors de cet export
-SOLUSDT | 62.9685 | 66.22 | -1.42894 $ | -5.42 % | prix Binance lors de cet export
-SPY | 690.664495 | 735.87 | -1.24038 $ | -6.81 % | 12 s au moteur
-XOM | 157.471225 | 162.275 | -1.09964 $ | -3.31 % | 22 s au moteur
-T | 21.6841525 | 23.05 | -0.86028 $ | -6.56 % | 11 s au moteur
-V | 402.708545 | 426.78 | -0.69425 $ | -6.24 % | 12 s au moteur
-HD | 335.97193 | 353.3 | -0.69416 $ | -5.42 % | 13 s au moteur
-MCD | 272.5086775 | 276.795 | -0.67807 $ | -1.83 % | 27 s au moteur
-CVX | 208.945475 | 213.76 | -0.65454 $ | -2.56 % | 29 s au moteur
-XLE | 60.519725 | 63.215 | -0.61023 $ | -4.71 % | 19 s au moteur
-HG=F | 5.3903035 | 5.6605 | -0.54736 $ | -5.27 % | 615 s au moteur
-C | 110.86454 | 117.77 | -0.53697 $ | -6.49 % | 11 s au moteur
-NOW | 84.307825 | 85.77 | -0.48475 $ | -1.99 % | 5 s au moteur
-ADBE | 214.842525 | 217.84 | -0.47281 $ | -1.65 % | 4 s au moteur
-LLY | 1369.984665 | 1399.36 | -0.33872 $ | -2.40 % | 11 s au moteur
-BTCUSDT | 52362.30575 | 52886.01 | -0.33795 $ | -1.25 % | prix Binance lors de cet export
-ABBV | 280.5846375 | 286.71 | -0.33447 $ | -2.44 % | 16 s au moteur
-VZ | 45.5921925 | 47.52 | -0.30915 $ | -4.48 % | 12 s au moteur
-NFLX | 57.3363175 | 58.98 | -0.30913 $ | -3.12 % | 10 s au moteur
-SBUX | 105.4822325 | 109.91 | -0.30317 $ | -4.45 % | 11 s au moteur
-MA | 639.4850975 | 659.995 | -0.28078 $ | -3.46 % | 17 s au moteur
-CRM | 171.75408 | 172.651 | -0.26103 $ | -0.77 % | 7 s au moteur
-XLF | 55.322325 | 56.34 | -0.22863 $ | -2.09 % | 12 s au moteur
-PEP | 138.5676815 | 140.01 | -0.16774 $ | -1.29 % | 18 s au moteur
-JPM | 317.3562425 | 319.91 | -0.13759 $ | -1.06 % | 16 s au moteur
-UPST | 16.3768075 | 16.54 | -0.13510 $ | -1.25 % | 5 s au moteur
-BAC | 47.1514125 | 47.615 | -0.12535 $ | -1.23 % | 10 s au moteur
-WFC | 79.330315 | 80.4 | -0.11825 $ | -1.60 % | 12 s au moteur
-MS | 163.79806 | 172.94 | -0.07357 $ | -5.84 % | 19 s au moteur
-PFE | 28.077954 | 28.391 | -0.07108 $ | -1.37 % | 13 s au moteur
-GM | 80.449755 | 81.07 | -0.05830 $ | -1.02 % | 17 s au moteur
-KRE | 66.636665 | 66.555 | -0.02244 $ | -0.13 % | 4 s au moteur
-BZ=F | 90.61467 | 90.47 | -0.01351 $ | -0.09 % | 628 s au moteur
-F | 11.33433 | 11.305 | +0.00189 $ | +0.01 % | 5 s au moteur
-KO | 94.862545 | 94.59 | +0.00420 $ | +0.04 % | 14 s au moteur
-COIN | 98.260845 | 97.785 | +0.02992 $ | +0.23 % | 8 s au moteur
-TLT | 80.6846375 | 80.02 | +0.03057 $ | +0.57 % | 13 s au moteur
-UBER | 64.9025325 | 64.17 | +0.09557 $ | +0.88 % | 12 s au moteur
-AAPL | 347.9509375 | 345.32 | +0.09814 $ | +0.51 % | 12 s au moteur
-MSTR | 71.7641 | 71.03 | +0.20454 $ | +0.77 % | 15 s au moteur
-ORCL | 106.680633 | 105.47 | +0.24404 $ | +0.89 % | 10 s au moteur
-MSFT | 473.313225 | 468.42 | +0.26327 $ | +0.79 % | 9 s au moteur
-WMT | 127.246345 | 125.62 | +0.29349 $ | +1.03 % | 15 s au moteur
+SI=F | 42.508735 | 46.49 | -2.51632 $ | -9.63 % | 628 s au moteur
+SHOP | 132.363785 | 139.155 | -2.32566 $ | -5.39 % | 35 s au moteur
+GLD | 317.48118 | 345.12 | -2.14127 $ | -8.97 % | 28 s au moteur
+UNH | 349.715055 | 365.62 | -2.09987 $ | -4.80 % | 28 s au moteur
+IWM | 262.96845 | 275.42 | -1.77913 $ | -4.99 % | 27 s au moteur
+ETHUSDT | 1497.440905 | 1576.68 | -1.72083 $ | -5.55 % | prix Binance lors de cet export
+COST | 1071.673895 | 1103.182 | -1.64249 $ | -3.19 % | 29 s au moteur
+SOLUSDT | 62.9685 | 66.28 | -1.45409 $ | -5.52 % | prix Binance lors de cet export
+SPY | 690.664495 | 735.33 | -1.22611 $ | -6.73 % | 29 s au moteur
+XOM | 157.471225 | 162.055 | -1.05309 $ | -3.17 % | 28 s au moteur
+T | 21.6841525 | 23.09 | -0.88451 $ | -6.74 % | 30 s au moteur
+MCD | 272.5086775 | 277.545 | -0.78046 $ | -2.10 % | 32 s au moteur
+HD | 335.97193 | 354.58 | -0.74306 $ | -5.80 % | 31 s au moteur
+V | 402.708545 | 428.205 | -0.73370 $ | -6.59 % | 30 s au moteur
+CVX | 208.945475 | 213.52 | -0.62510 $ | -2.44 % | 34 s au moteur
+XLE | 60.519725 | 63.14 | -0.59415 $ | -4.59 % | 31 s au moteur
+HG=F | 5.3903035 | 5.6595 | -0.54543 $ | -5.25 % | 628 s au moteur
+C | 110.86454 | 117.75 | -0.53547 $ | -6.47 % | 28 s au moteur
+NOW | 84.307825 | 85.37 | -0.36883 $ | -1.51 % | 31 s au moteur
+ADBE | 214.842525 | 217.02 | -0.36310 $ | -1.27 % | 31 s au moteur
+ABBV | 280.5846375 | 286.997 | -0.34853 $ | -2.54 % | 42 s au moteur
+NFLX | 57.3363175 | 59.2 | -0.34719 $ | -3.51 % | 29 s au moteur
+SBUX | 105.4822325 | 110.355 | -0.33193 $ | -4.88 % | 30 s au moteur
+VZ | 45.5921925 | 47.615 | -0.32354 $ | -4.69 % | 31 s au moteur
+LLY | 1369.984665 | 1397.075 | -0.31512 $ | -2.23 % | 30 s au moteur
+MA | 639.4850975 | 661.91 | -0.30510 $ | -3.76 % | 38 s au moteur
+BTCUSDT | 52362.30575 | 52812.64 | -0.30007 $ | -1.11 % | prix Binance lors de cet export
+XLF | 55.322325 | 56.35 | -0.23061 $ | -2.11 % | 28 s au moteur
+PEP | 138.5676815 | 140.4 | -0.20433 $ | -1.57 % | 28 s au moteur
+UPST | 16.3768075 | 16.625 | -0.19136 $ | -1.77 % | 35 s au moteur
+WFC | 79.330315 | 80.56 | -0.13318 $ | -1.80 % | 29 s au moteur
+JPM | 317.3562425 | 319.515 | -0.12135 $ | -0.93 % | 28 s au moteur
+BAC | 47.1514125 | 47.58 | -0.11780 $ | -1.16 % | 27 s au moteur
+MS | 163.79806 | 172.86 | -0.07295 $ | -5.79 % | 27 s au moteur
+PFE | 28.077954 | 28.385 | -0.06997 $ | -1.35 % | 34 s au moteur
+CRM | 171.75408 | 171.645 | -0.06296 $ | -0.19 % | 32 s au moteur
+KRE | 66.636665 | 66.66 | -0.05026 $ | -0.29 % | 32 s au moteur
+KO | 94.862545 | 95.01 | -0.04524 $ | -0.41 % | 28 s au moteur
+CL=F | 84.587685 | 84.62 | -0.02653 $ | -0.29 % | 606 s au moteur
+GM | 80.449755 | 80.58 | -0.02351 $ | -0.41 % | 32 s au moteur
+BZ=F | 90.61467 | 90.3 | +0.01464 $ | +0.10 % | 660 s au moteur
+TLT | 80.6846375 | 80.055 | +0.02826 $ | +0.53 % | 37 s au moteur
+AAPL | 347.9509375 | 346.33 | +0.04189 $ | +0.22 % | 29 s au moteur
+F | 11.33433 | 11.275 | +0.05686 $ | +0.27 % | 33 s au moteur
+COIN | 98.260845 | 97.34 | +0.08768 $ | +0.69 % | 31 s au moteur
+UBER | 64.9025325 | 64.195 | +0.09139 $ | +0.84 % | 28 s au moteur
+MSTR | 71.7641 | 71.3 | +0.10502 $ | +0.40 % | 31 s au moteur
+WMT | 127.246345 | 126.015 | +0.20490 $ | +0.72 % | 30 s au moteur
+MSFT | 473.313225 | 467.364 | +0.33817 $ | +1.01 % | 28 s au moteur
+ORCL | 106.680633 | 105.055 | +0.35129 $ | +1.28 % | 27 s au moteur
 
-Dernier export du moteur utilisé : 2026-12-03T16:02:12+0100
+Dernier export du moteur utilisé : 2026-12-03T16:11:53+0100
 Le nominal de ce TXT n’est pas celui des performances encaissées. Ne jamais confondre latent et clôtures réalisées.
 Interface Short Squeeze : cryptos rafraîchies chaque seconde dans le navigateur si Binance répond. Le site public et GitHub peuvent ajouter du délai.
 Aucune position, aucun réglage, aucune base de trading modifiés.
