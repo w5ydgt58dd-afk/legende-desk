@@ -1,64 +1,64 @@
 LONG SQUEEZE — RELEVÉ CONTINU (positions longues, achat d’actions haussières)
-Actualisé : 2026-12-04T16:45:38+01:00 Europe/Paris
+Actualisé : 2026-12-04T16:46:38+01:00 Europe/Paris
 PAPER — LIVE verrouillé — consultation en lecture seule
 Signal d’entrée (les 3 ensemble) : long si les 3 ensemble sur bougies 1h : (1) CASSURE dernier prix > plus haut des 20 bougies précédentes ET dernier > EMA20 > EMA50 ; (2) VOLUME bougie en cours ou dernière clôturée >= 2x la moyenne des 20 précédentes ET liquidité >= seuils MIN_DOLLAR_VOL ; (3) MOMENTUM +0,3 % sur 6 bougies ET prix > EMA20 journalière
 Reconstruction automatique toutes les 60 secondes. Prix cryptos : nouvelle demande au moment de cet export. Prix actions/matières : dernier prix disponible auprès du moteur.
-48 longs ouverts | latent total -6.7816 $ | 17 gagnants / 31 perdants (latent non encaissé, avec frais de sortie estimés)
+48 longs ouverts | latent total -7.2965 $ | 15 gagnants / 33 perdants (latent non encaissé, avec frais de sortie estimés)
 Stack PAPER 972.4679 $ | tickets engagés 960.0000 $ | budget libre 12.4679 $ | ticket suivant 12.4679 $
 Clôturés (revendus par leur règle de sortie) : 1 W / 18 L | PnL réalisé -27.53 $
 52 places libres sur 100. Nouveaux signaux frais : 0.
 
 symbole | entrée | dernier prix | latent net | % du ticket | fraîcheur source
-SMCI | 26.7283575 | 24.305 | -1.86059 $ | -9.30 % | 23 s au moteur
-AMD | 490.02489 | 446.36 | -1.82947 $ | -9.15 % | 23 s au moteur
-INTC | 63.701835 | 58.32 | -1.73715 $ | -8.69 % | 23 s au moteur
-AVGO | 338.859345 | 314.565 | -1.48173 $ | -7.41 % | 25 s au moteur
-HOOD | 75.2426025 | 70.08 | -1.42019 $ | -7.10 % | 29 s au moteur
-MU | 770.703159 | 718.16 | -1.41146 $ | -7.06 % | 23 s au moteur
-CL=F | 87.073515 | 82.05 | -1.20212 $ | -6.01 % | 624 s au moteur
-SPY | 761.590605 | 731.24 | -0.84583 $ | -4.23 % | 35 s au moteur
-NKE | 37.3936875 | 35.985 | -0.80230 $ | -4.01 % | 26 s au moteur
-AFRM | 65.7758715 | 63.315 | -0.79713 $ | -3.99 % | 24 s au moteur
-ARKK | 74.77737 | 71.98 | -0.79705 $ | -3.99 % | 25 s au moteur
-AMZN | 262.541205 | 253.45 | -0.74151 $ | -3.71 % | 24 s au moteur
-PEP | 143.9969625 | 139.57 | -0.66394 $ | -3.32 % | 41 s au moteur
-CVX | 217.1135025 | 210.81 | -0.62978 $ | -3.15 % | 32 s au moteur
-PYPL | 59.679825 | 58.21 | -0.54182 $ | -2.71 % | 34 s au moteur
-XOM | 165.232575 | 161.51 | -0.49990 $ | -2.50 % | 25 s au moteur
-AAPL | 355.207515 | 347.385 | -0.48978 $ | -2.45 % | 37 s au moteur
-WFC | 82.751355 | 80.995 | -0.47384 $ | -2.37 % | 30 s au moteur
-GOOGL | 293.036445 | 287.08 | -0.45591 $ | -2.28 % | 27 s au moteur
-XLE | 63.71184 | 62.52 | -0.42356 $ | -2.12 % | 26 s au moteur
-SLV | 41.76087 | 41.03 | -0.39949 $ | -2.00 % | 23 s au moteur
-QQQ | 668.043855 | 656.57 | -0.39298 $ | -1.96 % | 25 s au moteur
-KO | 96.8534025 | 95.84 | -0.25894 $ | -1.29 % | 30 s au moteur
-GLD | 344.41212 | 341.75 | -0.20435 $ | -1.02 % | 23 s au moteur
-LLY | 1432.73601 | 1422.526 | -0.19230 $ | -0.96 % | 32 s au moteur
-TLT | 81.1855725 | 80.715 | -0.16574 $ | -0.83 % | 30 s au moteur
-GC=F | 3769.6839 | 3751.2 | -0.14791 $ | -0.74 % | 631 s au moteur
-WMT | 128.6392875 | 128.345 | -0.09568 $ | -0.48 % | 28 s au moteur
-CAT | 591.35553 | 590.19 | -0.08935 $ | -0.45 % | 28 s au moteur
-PFE | 28.8994425 | 28.87 | -0.07034 $ | -0.35 % | 27 s au moteur
-CRWD | 268.5592125 | 268.4 | -0.06183 $ | -0.31 % | 25 s au moteur
-NG=F | 3.6368175 | 3.646 | +0.00043 $ | +0.00 % | 628 s au moteur
-RIVN | 12.616305 | 12.675 | +0.04292 $ | +0.21 % | 23 s au moteur
-IWM | 275.67777 | 277.3 | +0.06752 $ | +0.34 % | 25 s au moteur
-GE | 336.3030675 | 338.705 | +0.09264 $ | +0.46 % | 29 s au moteur
-XBI | 163.4166675 | 164.805 | +0.11967 $ | +0.60 % | 25 s au moteur
-MCD | 282.891375 | 286.281 | +0.18929 $ | +0.95 % | 30 s au moteur
-SNOW | 289.854855 | 293.655 | +0.21183 $ | +1.06 % | 26 s au moteur
-V | 424.73226 | 435.05 | +0.43513 $ | +2.18 % | 32 s au moteur
-VZ | 47.8239 | 49.09 | +0.47870 $ | +2.39 % | 23 s au moteur
-TSLA | 398.369085 | 411.465 | +0.60650 $ | +3.03 % | 26 s au moteur
-COST | 1076.848155 | 1115.26 | +0.66235 $ | +3.31 % | 42 s au moteur
-PLTR | 171.367641 | 178.27 | +0.75436 $ | +3.77 % | 34 s au moteur
-PG | 169.674795 | 177.64 | +0.88748 $ | +4.44 % | 35 s au moteur
-T | 22.13106 | 23.255 | +0.96420 $ | +4.82 % | 29 s au moteur
-DIS | 120.3951675 | 131.005 | +1.70987 $ | +8.55 % | 29 s au moteur
-CSCO | 99.52974 | 109.285 | +1.90734 $ | +9.54 % | 26 s au moteur
-PANW | 367.24353 | 465.115 | +5.27208 $ | +26.36 % | 27 s au moteur
+SMCI | 26.7283575 | 24.24 | -1.90916 $ | -9.55 % | 15 s au moteur
+AMD | 490.02489 | 445.2005 | -1.87672 $ | -9.38 % | 14 s au moteur
+INTC | 63.701835 | 58.215 | -1.77007 $ | -8.85 % | 13 s au moteur
+AVGO | 338.859345 | 314.22 | -1.50206 $ | -7.51 % | 23 s au moteur
+HOOD | 75.2426025 | 69.98 | -1.44673 $ | -7.23 % | 24 s au moteur
+MU | 770.703159 | 717.75 | -1.42208 $ | -7.11 % | 14 s au moteur
+CL=F | 87.073515 | 82.02 | -1.20900 $ | -6.04 % | 620 s au moteur
+SPY | 761.590605 | 730.61 | -0.86235 $ | -4.31 % | 26 s au moteur
+NKE | 37.3936875 | 35.955 | -0.81832 $ | -4.09 % | 28 s au moteur
+ARKK | 74.77737 | 71.95 | -0.80507 $ | -4.03 % | 22 s au moteur
+AFRM | 65.7758715 | 63.3 | -0.80168 $ | -4.01 % | 36 s au moteur
+AMZN | 262.541205 | 253.3 | -0.75292 $ | -3.76 % | 26 s au moteur
+PEP | 143.9969625 | 139.64 | -0.65423 $ | -3.27 % | 32 s au moteur
+CVX | 217.1135025 | 210.9 | -0.62151 $ | -3.11 % | 23 s au moteur
+PYPL | 59.679825 | 58.18 | -0.55186 $ | -2.76 % | 23 s au moteur
+WFC | 82.751355 | 80.87 | -0.50401 $ | -2.52 % | 22 s au moteur
+AAPL | 355.207515 | 347.18 | -0.50130 $ | -2.51 % | 29 s au moteur
+XOM | 165.232575 | 161.61 | -0.48781 $ | -2.44 % | 24 s au moteur
+GOOGL | 293.036445 | 286.772 | -0.47690 $ | -2.38 % | 22 s au moteur
+QQQ | 668.043855 | 655.61 | -0.42168 $ | -2.11 % | 22 s au moteur
+XLE | 63.71184 | 62.54 | -0.41729 $ | -2.09 % | 23 s au moteur
+SLV | 41.76087 | 41.01 | -0.40906 $ | -2.05 % | 19 s au moteur
+KO | 96.8534025 | 95.895 | -0.24760 $ | -1.24 % | 29 s au moteur
+GLD | 344.41212 | 341.73 | -0.20551 $ | -1.03 % | 18 s au moteur
+LLY | 1432.73601 | 1422.722 | -0.18957 $ | -0.95 % | 27 s au moteur
+TLT | 81.1855725 | 80.748 | -0.15762 $ | -0.79 % | 28 s au moteur
+GC=F | 3769.6839 | 3752.2 | -0.14261 $ | -0.71 % | 620 s au moteur
+CAT | 591.35553 | 589.83 | -0.10151 $ | -0.51 % | 21 s au moteur
+WMT | 128.6392875 | 128.31 | -0.10111 $ | -0.51 % | 25 s au moteur
+CRWD | 268.5592125 | 267.9 | -0.09901 $ | -0.50 % | 18 s au moteur
+PFE | 28.8994425 | 28.87 | -0.07034 $ | -0.35 % | 18 s au moteur
+NG=F | 3.6368175 | 3.638 | -0.04350 $ | -0.22 % | 619 s au moteur
+RIVN | 12.616305 | 12.645 | -0.00457 $ | -0.02 % | 13 s au moteur
+IWM | 275.67777 | 277.12 | +0.05448 $ | +0.27 % | 20 s au moteur
+GE | 336.3030675 | 338.55 | +0.08344 $ | +0.42 % | 18 s au moteur
+XBI | 163.4166675 | 164.715 | +0.10867 $ | +0.54 % | 19 s au moteur
+MCD | 282.891375 | 286.2 | +0.18357 $ | +0.92 % | 53 s au moteur
+SNOW | 289.854855 | 294.22 | +0.25075 $ | +1.25 % | 23 s au moteur
+V | 424.73226 | 434.71 | +0.41914 $ | +2.10 % | 31 s au moteur
+VZ | 47.8239 | 49.1 | +0.48288 $ | +2.41 % | 18 s au moteur
+TSLA | 398.369085 | 411.075 | +0.58695 $ | +2.93 % | 24 s au moteur
+COST | 1076.848155 | 1114.835 | +0.65447 $ | +3.27 % | 31 s au moteur
+PLTR | 171.367641 | 178.23 | +0.74970 $ | +3.75 % | 25 s au moteur
+PG | 169.674795 | 177.56 | +0.87807 $ | +4.39 % | 31 s au moteur
+T | 22.13106 | 23.26 | +0.96871 $ | +4.84 % | 26 s au moteur
+DIS | 120.3951675 | 130.995 | +1.70821 $ | +8.54 % | 26 s au moteur
+CSCO | 99.52974 | 109.18 | +1.88627 $ | +9.43 % | 23 s au moteur
+PANW | 367.24353 | 465.13 | +5.27289 $ | +26.36 % | 24 s au moteur
 
-Dernier export du moteur utilisé : 2026-12-04T16:45:19+0100
+Dernier export du moteur utilisé : 2026-12-04T16:46:19+0100
 Le nominal de ce TXT n’est pas celui des performances encaissées. Ne jamais confondre latent et clôtures réalisées.
 Interface Long Squeeze : cryptos rafraîchies chaque seconde dans le navigateur si Binance répond. Le site public et GitHub peuvent ajouter du délai.
 Aucune position, aucun réglage, aucune base de trading modifiés.
